@@ -7,8 +7,8 @@ Alexander Maburi Jr.,
 Jake Lenny, 
 Gustavo Costa
 
-Topic:
+Topic: AI Agents as Operators
 
-Topic Question:
+Topic Question: How much liberty AI should have?
 
 YT LINK:
