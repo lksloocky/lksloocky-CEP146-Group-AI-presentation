@@ -3,7 +3,7 @@ Group presentation about AI for CEP class
 
 
 Members:
-Alexander Maburi Jr., 
+Alexander Maburi , 
 Jake Lenny, 
 Gustavo Costa
 
