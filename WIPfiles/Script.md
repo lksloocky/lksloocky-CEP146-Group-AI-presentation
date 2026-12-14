@@ -1,10 +1,10 @@
 ~~Script will go here -~~ script is here
 
-Intro segment (with intro): 15 seconds
+Intro segment (with intro): 1 minute ish
 -
 "How Much Liberty Should AI-Agents Have? A Multi-Perspective Presentation"
 
-"This presentation is for CEP146 and will be presented by Gustavo, Jake, and Maburi in that Order"
+"This presentation is for CEP146 and will be presented by Jake, Maburi, and Gustavo in that Order"
 
 "it is clear - of the modern era - that AI is the technology of the moment."
 
