@@ -14,7 +14,7 @@ Intro segment (with intro): 1 minute ish
 
 "Alas though, there are two massive issues possible for systems relying on, if not surrendering control, to AI decision making: Prompt/Manual Infiltration, Agent Error, and Privacy violations"
 
-Maburi Segment 52 seconds
+## Maburi Segment 52 seconds ##
 ## How AI Takes Jobs From People and what it means for workers ##
 
 "Hello. Today, I'm going to talk about how artificial intelligence affects employment. AI replaces jobs gradually through three steps. First, it learns tasks from human work. Second, companies use AI to automate those tasks. Finally, fewer workers are needed, and some jobs may disappear. According to the World Economic Forum's 2025 report, AI and information-processing technologies are projected to displace 9 million jobs while creating 11 million by 2030. Jobs such as clerical workers, legal secretaries, and graphic designers are under pressure. This shows why workers need to develop new skills and adapt to technological changes. Thank you."
