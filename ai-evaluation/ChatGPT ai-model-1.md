@@ -1,3 +1,39 @@
+I'm doing a presentation and would like to receive some feedback 
+Analyse the following GitHub repo and you tube video from the presentation 
+
+https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation](https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation)
+https://youtu.be/vVqSjYOfbLw](https://youtu.be/vVqSjYOfbLw)
+
+Use this rubrics as a guideline for marks
+
+Rubric (50 points total)
+
+Content & Presentation (25)
+- Recent AI topic (last 6–12 months)
+- Accurate and clear explanation
+- Organized video (2:30–3:00 minutes)
+- Explains societal impact
+- Ends with a discussion question
+- All members participate
+
+GitHub Collaboration (25)
+- Organized repository
+- All members contributed commits
+- Uses Issues, branches, and Pull Requests
+- README includes team names, topic summary, video link, discussion question, and sources
+- Uses GitHub Discussions
+
+Provide:
+1. A score for each category and criterion.
+2. Total score and letter grade.
+3. Strengths.
+4. Areas for improvement.
+5. Missing rubric requirements.
+6. Specific recommendations to improve the project before submission.
+
+**AI evaluation**
+
+
 I’ll assess this against your 50-point rubric only: 25 points for Content & Presentation and 25 for GitHub Collaboration. I’ll distinguish between requirements that can be verified and those that cannot, so unverified items aren’t automatically treated as failures.# CEP146 Group Project Evaluation
 
 Project topic: AI Agents as Operators
