@@ -1,173 +1,254 @@
-I'm doing a presentation and would like to receive some feedback 
+I'm doing a presentation and would like to receive some feedback \
 Analyse the following GitHub repo and you tube video from the presentation 
 
-https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation](https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation)
-https://youtu.be/vVqSjYOfbLw](https://youtu.be/vVqSjYOfbLw)
+[https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation\\](https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation\\)]\([https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation\]\\(https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation\\))\\](https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation]\\\(https://github.com/lksloocky/lksloocky-CEP146-Group-AI-presentation\\\)\)\\)\
+[https://youtu.be/vVqSjYOfbLw\\](https://youtu.be/vVqSjYOfbLw\\)]\([https://youtu.be/vVqSjYOfbLw\]\\(https://youtu.be/vVqSjYOfbLw\\)](https://youtu.be/vVqSjYOfbLw]\\\(https://youtu.be/vVqSjYOfbLw\\\)))
 
-Use this rubrics as a guideline for marks
-
-Rubric (50 points total)
-
-Content & Presentation (25)
-- Recent AI topic (last 6–12 months)
-- Accurate and clear explanation
-- Organized video (2:30–3:00 minutes)
-- Explains societal impact
-- Ends with a discussion question
-- All members participate
-
-GitHub Collaboration (25)
-- Organized repository
-- All members contributed commits
-- Uses Issues, branches, and Pull Requests
-- README includes team names, topic summary, video link, discussion question, and sources
-- Uses GitHub Discussions
-
-Provide:
-1. A score for each category and criterion.
-2. Total score and letter grade.
-3. Strengths.
-4. Areas for improvement.
-5. Missing rubric requirements.
-6. Specific recommendations to improve the project before submission.
+Use this rubrics as a guideline for marks\
+Grading Rubric (each category is worth 25 points, total out of 100):\
+\
+1\. Content & Presentation (25 points)\
+&#x20;  \- Is the AI topic recent (within the last 6–12 months)?\
+&#x20;  \- Is the information accurate and well-explained in simple, clear language?\
+&#x20;  \- Is the video organized and within the 2:30–3:00 minute time limit?\
+&#x20;  \- Does the group explain why this AI topic matters to society?\
+&#x20;  \- Does the video end with a thoughtful discussion question?\
+&#x20;  \- Do all team members participate in the video?\
+\
+2\. GitHub Collaboration (25 points)\
+&#x20;  \- Is the repository organized and easy to navigate?\
+&#x20;  \- Did all team members make commits?\
+&#x20;  \- Are GitHub Issues, branches, and pull requests used?\
+&#x20;  \- Does the README contain all required information (team names, topic \
+&#x20;    summary, YouTube link, discussion question, sources)?\
+&#x20;  \- Is the Discussion board used for team communication or peer responses?\
+\
+3\. AI Evaluation Setup (25 points)\
+&#x20;  \- Did the group submit to 2 different AI models?\
+&#x20;  \- Are the full prompts saved and visible in the repository?\
+&#x20;  \- Is the rubric included in the prompt so the AI has context?\
+&#x20;  \- Is the AI's full response saved alongside the prompt?\
+&#x20;  \- Is the prompt specific and thoughtful, or is it vague and generic?\
+\
+4\. Reflection Quality (25 points)\
+&#x20;  \- Does the reflection compare the two AI grading results?\
+&#x20;  \- Does the group share a clear opinion about whether they agree \
+&#x20;    with the AI's suggested grade?\
+&#x20;  \- Does the group reflect on how AI helped or did not help \
+&#x20;    during their research?\
+&#x20;  \- Is the reflection honest and specific, with real examples?\
+\
+\---\
+\
+Please provide:\
+\- A score out of 25 for each of the 4 categories above\
+\- A total score out of 100\
+\- 2–3 specific strengths of this project\
+\- 2–3 specific areas that could be improved\
+\- Any other comments you think are useful
 
 **AI evaluation**
 
+AI Group Presentation – Project Evaluation
+Project: AI Agents as Operators
+Group members: Alexander Maburi, Jake Lenny, and Gustavo Costa
+Course: CEP146 – Essential Tools for Programmers
 
-I’ll assess this against your 50-point rubric only: 25 points for Content & Presentation and 25 for GitHub Collaboration. I’ll distinguish between requirements that can be verified and those that cannot, so unverified items aren’t automatically treated as failures.# CEP146 Group Project Evaluation
+I will assess the project using your four-category rubric, with 25 points assigned to each category.
 
-Project topic: AI Agents as Operators
-Team members identified in the repository: Alexander Maburi, Jake Lenny, and Gustavo Costa.
+The GitHub repository identifies the topic as “AI Agents as Operators” and raises the discussion question: “How much liberty should AI have?” This is a relevant topic because AI agents can increasingly perform tasks and make decisions with limited human intervention. 
 
-Provisional assessment
- 
-22/50
-44% — provisional suggested grade: F
+GitHub
 
-Important limitation: I attempted to access the GitHub repository and YouTube video again, but they were not accessible through the available review tools. I can use the repository details from the earlier review, but I cannot honestly claim to have watched the video. Therefore, the Content & Presentation score is provisional and should be revised after the video is reviewed.
-1. Scores by category and criterion
-A. Content & Presentation — 9/25
-Criterion	Score	Feedback
-Recent AI topic (last 6–12 months)	2/4	AI agents are relevant, but the presentation needs to identify a specific recent development rather than discuss the general concept alone.
-Accurate and clear explanation	2/5	The available project information identifies the topic, but the technical explanation cannot be verified without the video.
-Organized video (2:30–3:00)	1/4	Video duration, structure, pacing, and transitions could not be verified.
-Explains societal impact	1/3	The project should clearly discuss how AI agents affect people, workplaces, privacy, and decision-making.
-Ends with a discussion question	2/2	The README reportedly includes the question: “How much liberty AI should have?”
-All members participate	0/3	Participation could not be verified. This is not confirmation that members did not participate.
-Total	9/25	Provisional
-Feedback: The topic has good potential for an introductory AI presentation. However, a strong presentation should explain what an AI agent is, how it differs from a conventional chatbot, how it makes decisions or performs tasks, and what limitations it has. The discussion of societal impact should be more than a brief mention.
-B. GitHub Collaboration — 13/25
-Criterion	Score	Feedback
-Organized repository	3/4	The repository reportedly contains a README, slides, sources file, guidelines, and working files.
-All members contributed commits	2/5	The repository showed 26 commits, but individual contributions from all three members were not conclusively verified.
-Uses Issues	2/2	An issue titled “Repository Formatting” was identified.
-Uses branches	1/2	A main branch was visible, but meaningful use of separate working branches was not established.
-Uses Pull Requests	0/3	No completed or open pull requests were identified in the earlier review.
-README requirements	4/6	Team names, topic, video link, and discussion question were reportedly included. The topic summary and sources were insufficient.
-Uses GitHub Discussions	1/3	Discussion activity could not be adequately verified.
-Total	13/25	
-Feedback: The repository has a reasonable starting structure, and the issue shows some evidence of collaboration. However, the project needs stronger evidence of teamwork through individual contributions, branches, pull requests, and meaningful discussions.
-2. Overall suggested grade
-Content & Presentation
-9/25
+One limitation: I could access the GitHub repository, but the YouTube video could not be played or retrieved through the available viewer. I will distinguish between evidence I can verify and items that still need video inspection rather than inventing a video score.
+1. Suggested grading breakdown
+Assessment based on the publicly visible repository and the evidence available as of December 15, 2026.
+Overall suggested mark
+Provisional
 
-GitHub Collaboration
+53 / 100
+A provisional assessment, not an official course grade. The video could not be independently reviewed.
+Assessment category	Score
+1. Content & Presentation	14/25
+2. GitHub Collaboration	13/25
+3. AI Evaluation Setup	11/25
+4. Reflection Quality	15/25
+Total	53/100
+Category 1: Content & Presentation
+14/25
+Needs verification
+
+Positive observations:
+- The topic, AI Agents as Operators, is relevant to artificial intelligence.
+- The question, "How much liberty should AI have?", is thought-provoking and encourages discussion about human control and AI autonomy.
+- The repository includes a YouTube presentation link.
+Areas of concern:
+- The topic is broad. It would be stronger if connected to a specific AI development or current event from the last 6–12 months.
+- The README does not provide a summary of the actual presentation content.
+- I could not verify the video's duration, accuracy, organization, speaking participation, or ending question.
+- The social implications of AI agents should be supported with specific examples, such as privacy, accountability, employment, and human oversight.
+Grading judgment: The topic and discussion question provide a reasonable foundation, but the presentation itself needs to be reviewed before awarding a higher mark.
+Category 2: GitHub Collaboration
 13/25
+Needs improvement
 
-Total
-22/50
+This category has some visible evidence of teamwork, but the repository needs better organization and documentation.
 
-Percentage
-44%
+What the group did well:
+- The repository contains 26 commits.
+- There is at least one GitHub Issue.
+- Three group members are identified in the README.
+- The repository contains separate files for guidelines, sources, and presentation materials. 
+  
+  GitHub+2
+What needs improvement:
+Requirement	Observation
+Repository organization	Basic structure exists, but needs improvement.
+Team commits	26 commits are reported, but individual contribution distribution needs verification.
+Issues	At least one issue exists.
+Branches	No clear evidence of collaborative branch use.
+Pull requests	No pull requests found.
+README	Contains names, topic, question and video link, but lacks a topic summary and sources.
+Discussions	No visible evidence of meaningful Discussion board activity.
+Sources	"SOURCES.md contains only the words ""Sources Below."""
+The lack of pull requests is particularly important because the assignment specifically expects students to demonstrate collaborative GitHub workflows. 
 
-Suggested letter grade
-F — provisional
+GitHub+2
 
-Letter-grade conversion depends on your college's grading scale. This mark should not be treated as final until the video is assessed.
-3. Strengths
-The project demonstrates several positive elements:
-1. Relevant AI subject: AI agents are an important area of artificial intelligence and offer opportunities to discuss automation and human oversight.
-2. Team identification: The README reportedly identifies all three group members.
-3. Video included: The repository provides a link to the group's presentation.
-4. Discussion question: The question about how much freedom AI should have encourages critical thinking.
-5. Repository organization: Files such as slides.md, SOURCES.md, and GuideLine.md provide a foundation for organizing project materials.
-6. Evidence of collaboration: The issue and commit history suggest that some group coordination took place.
-4. Areas for improvement
-Content and presentation
-- Explain AI agents using a simple, real-world example.
-- Compare an AI agent with a regular chatbot.
-- Explain how an agent receives a goal, plans tasks, uses tools, and evaluates results.
-- Include a recent example or development from 2026, supported by a credible source.
-- Discuss both advantages and disadvantages, including privacy, errors, job changes, and human oversight.
-- Make sure every group member has a meaningful speaking role.
-- Keep the presentation within the required 2:30–3:00 minutes.
-GitHub collaboration
-- Improve the README so someone unfamiliar with the project can understand it.
-- Add proper references to SOURCES.md.
-- Ensure each team member contributes meaningful commits.
-- Use branches to work on separate parts of the project.
-- Open pull requests and document reviews before merging.
-- Use GitHub Discussions to exchange ideas and reflect on the topic.
-5. Missing or unverified rubric requirements
-Requirement	Status from earlier review
-Recent AI development from the last 6–12 months	Needs stronger evidence
-Accurate and clear explanation	Not verified
-Video duration of 2:30–3:00	Not verified
-Societal impact	Needs improvement
-Discussion question	Present
-All members participate	Not verified
-Organized repository	Mostly present
-All members contribute commits	Not verified
-Issues	Present
-Branches	Insufficient evidence
-Pull Requests	Not identified
-README contains team names	Present
-README contains topic summary	Needs improvement
-README contains video link	Present
-README contains discussion question	Present
-README contains sources	Incomplete
-GitHub Discussions	Not verified
-One particularly important issue is SOURCES.md. The earlier review found that it contained only “Sources Below,” rather than a proper list of references. This should be corrected before submission.
-6. Specific recommendations before submission
-I would prioritize these changes:
-High
-1. Complete the sources file
+Grading judgment: The group has demonstrated some GitHub activity, but uploading files and making commits alone does not demonstrate the full collaboration process.
+Category 3: AI Evaluation Setup
+11/25
+Needs improvement
 
-Add credible sources, publication dates, article titles, and working links. Include sources that support the presentation's explanation of AI agents and their societal impact.
+The group reports using two different AI models:
+1. ChatGPT
+2. Claude
+This is a positive step because the assignment requires comparing feedback from two different AI systems.
 
+The reflection also mentions their grading results:
+- ChatGPT: 22/50 for video and GitHub.
+- Claude: 11/25 for the GitHub section.
+However, there are important documentation problems.
+Requirement	Assessment
+Two AI models used	Reported complete
+Full prompts saved	Not verified
+Rubric included in prompts	Not verified
+Full AI responses saved	Not verified
+Specific prompts	Insufficient evidence
+The reflection summarizes some of the AI feedback, but I could not locate the required dedicated ai-evaluation folder containing both complete prompts and responses.
 
-High
-2. Strengthen the README
+The assignment explicitly requires the prompts and full AI responses to be saved in that folder. 
 
-Include a clear topic summary, team members, video link, discussion question, and properly formatted references.
+GitHub+1
 
+Grading judgment: Using two AI models is good, but the group must provide evidence of exactly what was submitted and what the AI returned.
+Category 4: Reflection Quality
+15/25
+Partially achieved
 
-High
-3. Verify the presentation requirements
+This is one of the better-documented parts of the project.
 
-Check the video duration, speaking roles, explanation, societal impact, and final discussion question.
+Strengths:
+- The group identifies ChatGPT and Claude as the two AI models.
+- It explains that ChatGPT provided more detailed feedback.
+- It identifies similarities between the two models, including concerns about the README, sources, and GitHub Discussions.
+- The group acknowledges that AI evaluation can be limited when the AI cannot access the video.
+The reflection also includes a separate discussion about teamwork, communication, time management, and the importance of human supervision when using AI. 
 
+GitHub
 
-Medium
-4. Demonstrate GitHub collaboration
+Weaknesses:
+1. The comparison between the two AI grading results is relatively brief.
+2. The group does not clearly explain whether it agrees or disagrees with each suggested grade, supported by specific examples.
+3. The reflection about AI-assisted research lacks concrete examples of actual research prompts, helpful responses, and information that needed correction.
+4. The reflection could follow the required A1–A5 and B1–B4 structure more closely.
+Grading judgment: The reflection demonstrates genuine understanding and some critical thinking, but it needs more specific examples and deeper analysis.
+2. Three specific strengths of the project
+1. Relevant and engaging AI topic
 
-Have each member contribute work through their own commits, use branches, and create pull requests with reviews.
+AI Agents as Operators is an interesting subject. The question about how much freedom AI should have creates opportunities to discuss responsibility, decision-making, and human supervision.
 
+2. Evidence of teamwork
 
-Medium
-5. Use GitHub Discussions
+The repository has 26 commits and at least one issue. This demonstrates that the group made an effort to use GitHub during the project rather than simply submitting a presentation.
 
-Start a discussion about the project's central question: how much independence should AI agents have, and when should humans intervene?
+3. Honest reflection on AI limitations
 
+The group recognizes that AI grading is not always reliable. In particular, ChatGPT could not access the YouTube video, which affected its evaluation. Recognizing this limitation demonstrates some critical thinking about AI tools.
+3. Three specific areas for improvement
+1. Improve GitHub documentation and collaboration
 
+This is one of the biggest weaknesses.
 
-Example of a stronger README topic summary
-You could use a paragraph like this:
-Project Overview: This project explores AI agents and their role in modern artificial intelligence. It explains how AI agents receive objectives, make decisions, interact with tools, and complete tasks with varying levels of human supervision. The presentation also examines their applications, benefits, limitations, and societal implications, including employment, privacy, accountability, and the importance of human oversight.
+I recommend:
+- Expand the README with a proper topic summary and project objectives.
+- Add credible references to SOURCES.md.
+- Create meaningful branches for individual contributions.
+- Use pull requests to review and merge contributions.
+- Use GitHub Discussions to demonstrate communication and peer feedback.
+2. Improve AI evaluation documentation
 
-Final instructor-style feedback
-The project has a relevant topic and a reasonable starting point for demonstrating both AI knowledge and GitHub collaboration. The repository shows some organizational effort, but its documentation and evidence of collaborative development need improvement. The most important areas to address are the incomplete sources file, stronger README documentation, and clearer evidence of individual contributions.
+The group should create an ai-evaluation folder containing:
+- chatgpt-evaluation.md
+- claude-evaluation.md
+Each file should include the complete prompt, the grading rubric, and the complete AI response.
 
-My current suggested mark is 22/50 (44%), but I would not finalize the grade without reviewing the actual video.
+This would make the AI evaluation process transparent and verifiable.
 
-If you upload the presentation video as an MP4 file, I can assess its actual content, timing, clarity, societal impact, and individual participation, then revise the Content & Presentation score.
+3. Strengthen the reflection
+
+The reflection should provide more specific examples.
+
+For example:
+
+Instead of simply saying ChatGPT was more detailed than Claude, explain which feedback was more useful, why it was useful, and whether the group agreed with the suggested marks.
+
+The group should also explain how AI helped during the actual research process, not just during grading.
+4. Additional instructor comments
+There are three important observations I would highlight.
+
+A. The presentation topic needs a stronger connection to a current event.
+
+AI Agents as Operators is a broad subject. The assignment specifically asks students to research a recent or ongoing AI-related development.
+
+A stronger approach would be to identify a particular development in autonomous AI agents, explain what happened, and discuss its implications for society.
+
+B. The group should distinguish between AI assistance and AI decision-making.
+
+This is particularly important given the topic.
+
+The presentation should explain:
+- What AI agents are.
+- How they differ from ordinary chatbots.
+- How they make decisions and execute tasks.
+- What risks arise when they operate without human approval.
+- Why human supervision remains important.
+C. The assignment guideline contains an additional requirement.
+
+The instructor's project guidelines actually divide the assessment into five categories, separating AI Grading Reflection and AI Research Reflection. Your supplied rubric combines these into one Reflection Quality category. I have followed your four-category rubric for this evaluation. 
+
+GitHub
+
+5. Final assessment summary
+Category	Score	Main reason
+Content & Presentation	14/25	Relevant topic, but video not independently verified.
+GitHub Collaboration	13/25	Some collaboration evidence, but missing important GitHub workflows.
+AI Evaluation Setup	11/25	Two models reportedly used, but full prompts and responses are not available.
+Reflection Quality	15/25	Honest reflection, but lacks depth and specific research examples.
+TOTAL	53/100	Provisional assessment
+Overall instructor feedback
+
+This project demonstrates a reasonable understanding of AI agents and their potential impact on society. The group selected an interesting topic, established a meaningful discussion question, and made an effort to use AI tools to evaluate its work.
+
+However, the project loses marks through incomplete documentation, limited use of GitHub collaboration features, and insufficient evidence of the AI evaluation process. The reflection demonstrates awareness of AI limitations but requires more detailed comparisons and specific examples.
+
+The group has established a good foundation, but needs to improve its documentation, research evidence, and use of collaborative tools to achieve a higher grade.
+
+6. One important consideration before finalizing the grade
+I would not treat 53/100 as a definitive final mark because I could not independently inspect the YouTube recording.
+
+The video accounts for a substantial part of the first category. If it is well-organized, within the required time, explains the topic accurately, and includes all three members, the Content & Presentation score could increase.
+
+My recommendation: Review the actual video before confirming the final grade.
+
+You can also upload the presentation video or its transcript here. I can then assess the actual explanations, speaking participation, timing, organization, accuracy, and conclusion, and revise the first category score accordingly.
