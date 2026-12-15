@@ -11,4 +11,4 @@ Topic: AI Agents as Operators
 
 Topic Question: How much liberty AI should have?
 
-YT LINK:
+YT LINK: https://youtu.be/vVqSjYOfbLw
